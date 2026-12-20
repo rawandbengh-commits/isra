@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#160d20" />
+  <title>Une lettre pour toi ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="stars" aria-hidden="true"></div>
+
+  <main class="page">
+    <nav class="topbar">
+      <span class="tiny-heart">♥</span>
+      <span>UNE LETTRE POUR TOI</span>
+      <span class="topbar-date">20 · 12 · 2026</span>
+    </nav>
+
+    <section class="hero">
+      <p class="eyebrow reveal">J’ai quelque chose à te dire…</p>
+      <h1 class="reveal">À toi,<br><em>la personne qui compte.</em></h1>
+      <p class="hero-copy reveal">J’ai pris le temps de mettre mes pensées en mots.<br>Lis cette lettre quand tu te sentiras prête.</p>
+      <button class="open-button reveal" id="openLetter">
+        <span>Ouvrir ma lettre</span><span class="button-heart">♥</span>
+      </button>
+      <div class="scroll-hint">FAIS DÉFILER <span>↓</span></div>
+    </section>
+
+    <section class="letter-section" id="letter">
+      <div class="section-label"><span></span> QUELQUES MOTS SINCÈRES <span></span></div>
+      <article class="letter-card">
+        <div class="card-decoration">❝</div>
+        <p class="salutation">Mon amour,</p>
+        <p>Je ne vais pas chercher de belles excuses pour justifier ce que j’ai fait. Je t’ai trompée, j’ai brisé ta confiance, et je sais que mes actes ont pu te faire énormément de mal. J’en prends la responsabilité.</p>
+        <p>Tu méritais de l’honnêteté, du respect et de la loyauté. Je suis sincèrement désolé de ne pas avoir été à la hauteur de cela. Je comprends que des mots ne suffisent pas à réparer ce que j’ai abîmé.</p>
+        <p>Je tiens profondément à toi. Je ne veux pas te faire de promesses simplement pour te retenir : je veux te montrer, par mes choix et mes actes, que je peux être honnête et digne de confiance.</p>
+        <p>Je ne te demande pas d’oublier, ni de me pardonner tout de suite. Tu as le droit d’être blessée, en colère, de prendre du temps ou même de choisir ce qui est le mieux pour toi. Je respecterai ton rythme et ta décision.</p>
+        <p class="closing">Je suis désolé. Et si tu m’en laisses un jour la possibilité, j’aimerais reconstruire, doucement, avec sincérité.</p>
+        <p class="signature">Avec tout mon cœur, <span>Moi ♥</span></p>
+      </article>
+    </section>
+
+    <section class="promise-section">
+      <div class="section-label"><span></span> CE QUE JE VEUX TE PROUVER <span></span></div>
+      <h2>Pas seulement avec des mots.</h2>
+      <div class="promise-grid">
+        <div class="promise"><div class="promise-icon">♡</div><h3>La vérité</h3><p>Être honnête, même quand c’est difficile.</p></div>
+        <div class="promise"><div class="promise-icon">✧</div><h3>Le respect</h3><p>Respecter tes sentiments, tes limites et ton temps.</p></div>
+        <div class="promise"><div class="promise-icon">∞</div><h3>Les actes</h3><p>Faire des changements réels et durables, pas de simples promesses.</p></div>
+      </div>
+    </section>
+
+    <section class="final-section">
+      <div class="big-heart">♥</div>
+      <p class="eyebrow">UNE DERNIÈRE CHOSE</p>
+      <h2>Tu comptes pour moi.<br><em>Et je suis désolé.</em></h2>
+      <p class="final-copy">Quelle que soit ta réponse, merci d’avoir pris le temps de me lire.</p>
+      <button class="quiet-button" id="sendLove">Un petit cœur pour toi</button>
+      <p class="small-note">Aucune réponse n’est attendue. Prends le temps qu’il te faut.</p>
+    </section>
+
+    <footer>FAIT AVEC SINCÉRITÉ <span>♥</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status">Ce cœur est pour toi. ♥</div>
+  <script src="script.js"></script>
+</body>
+</html>
